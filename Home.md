@@ -26,4 +26,9 @@ Here you will find all the documentation, resources and decisions taken by our t
 ## The Team
 - Shubhankar Joshi https://linkedin.com/in/jos
 
+- Taylor...
+
+- Erlin...
+
+- Ivana...
 
