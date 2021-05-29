@@ -3,6 +3,10 @@ Welcome to AirBNSki Wiki.
 
 Here you will find all the documentation, resources and decisions taken by our team during development of the application.
 
+## Data Sources & External APIs
+- Google Maps API
+...
+
 ## App Components
 - React Front: http://airbnski.ch `Port:80`
 
