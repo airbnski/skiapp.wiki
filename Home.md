@@ -8,6 +8,8 @@ Here you will find all the documentation, resources and decisions taken by our t
 ...
 
 ## App Components
+All of AirBNSKi's infrastructure is hosted on the Google Cloud Platform.
+
 - React Front: http://airbnski.ch `Port:80`
 
 - Resort Microservice: http://airbnski.ch:8082 `Port:8082`
