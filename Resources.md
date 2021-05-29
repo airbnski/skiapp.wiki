@@ -7,3 +7,7 @@ The following sites were used for all relevant tutorials & information.
 5. https://vexxhost.com/resources/tutorials/how-to-run-nginx-in-a-docker-container-on-ubuntu-16-04
 6. https://www.codenotary.com/blog/extremely-useful-docker-commands/
 7. https://www.oreilly.com/library/view/learning-continuous-integration/9781788479356/b82c23b3-5394-499d-a3f4-44f9da9ee6b9.xhtml
+8. https://docs.docker.com/compose/install/
+9. https://docs.docker.com/compose/networking/
+10. https://docs.docker.com/compose/gettingstarted/
+11. https://www.callicoder.com/spring-boot-mysql-react-docker-compose-example/
