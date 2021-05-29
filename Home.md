@@ -3,6 +3,13 @@ Welcome to AirBNSki Wiki.
 
 Here you will find all the documentation, resources and decisions taken by our team during development of the application.
 
+## App Components
+- React Front: http://airbnski.ch `Port:80`
+
+- Resort Microservice: http://airbnski.ch:8082 `Port:8082`
+
+- Weather Microservice: http://airbnski.ch:8081 `Port:8081`
+
 ## Important Links
 - The AirBNSki App: http://airbnski.ch
 
