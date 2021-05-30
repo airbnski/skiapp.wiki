@@ -28,9 +28,9 @@ All of AirBNSKi's infrastructure is hosted on the Google Cloud Platform.
 ## The Team
 - Shubhankar Joshi https://linkedin.com/in/jos
 
-- Taylor...
+- Taylor McCants https://www.linkedin.com/in/taylormccants/
 
-- Erlin...
+- Erlin Zylalaj
 
 - Ivana...
 
