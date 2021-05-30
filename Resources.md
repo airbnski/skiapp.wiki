@@ -11,3 +11,4 @@ The following sites were used for all relevant tutorials & information.
 9. https://docs.docker.com/compose/networking/
 10. https://docs.docker.com/compose/gettingstarted/
 11. https://www.callicoder.com/spring-boot-mysql-react-docker-compose-example/
+12. https://stackoverflow.com/questions/56374921/how-to-address-backend-host-with-axios-when-frontend-and-backend-are-in-virtual
