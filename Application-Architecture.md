@@ -11,6 +11,7 @@ Our build server is hosted on the Google Cloud Platform. We make use of Jenkins 
 # Production Infrastructure
 Our production infrastructure is hosted on the Google Cloud Platform. Once the build server pushes the container images to Dockerhub, a deploy Jenkins pipeline spins up the new images on the production virtual machine running docker with the docker-compose command. This makes sure that the production virtual machine is always running and serving requests, even if development builds fail.
 
+[Production Infrastructure](https://drive.google.com/file/d/1SliBRm9kq56v4DXxP7Th8Xt76H6-H5hM/view?usp=sharing)
  
 
 # Technologies Used
