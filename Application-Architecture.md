@@ -3,6 +3,9 @@
 
 **Back End**: Our backend micro services are written in Java with Spring framework. 
 
+# Build Infrastructure
+Our build server is hosted on Google Cloud Platform.
+
 # Technologies Used
 **GitHub:** This will be used as our code repository where we create our feature branches, commit changes, and conduct pull requests to merge branches before deployment. We will also likely use this for issue tracking by creating tickets as we find issues.
 
