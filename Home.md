@@ -16,7 +16,9 @@ https://openskimap.org/?about
 https://github.com/russellporter/openskimap.org
 
 ### Weather API
-To provide real time weather forecast of areas of different ski resorts, we use the XYZ Api. This Api is integrated into the Weather micro service.
+To provide real time weather forecast of areas of different ski resorts, we use the OpenWeather Api. This Api is integrated into the Weather micro service.
+
+http://openweathermap.org/
 
 ### Google Maps API
 We make use of the Google Maps JavaScript & Google Maps Embed API to visualise the ski resorts on our front end.
