@@ -1,9 +1,10 @@
 # REST Interface Specifications
 
 ## Finalized Documentation
-Our Swagger REST Interface Specification can be accessed here: http://airbnski.ch:8082/
+Our Swagger REST Interface Specification can be accessed here: http://airbnski.ch:8082/ We used this for our API design, development, as well as documentation. This was produced using Swagger Code Generation to provide an API interface for the resort service that is used by the client. We used this heavily for testing as well to ensure the proper payloads were being sent and recieved.
 
 ## Initially Proposed Interface
+This was the rough outline before implementation. After we created a Swagger file, we used that for modificaiton and testing to be our living documentation. 
 <table>
   <tr>
    <td><strong>Mapping</strong>
