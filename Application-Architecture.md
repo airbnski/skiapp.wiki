@@ -6,6 +6,8 @@
 # Build Infrastructure
 Our build server is hosted on Google Cloud Platform.
 
+[Build Infrastructure](https://drive.google.com/file/d/1k2nyKCGq8OSkzCY1M6TrPStDoUHJoz_9/view?usp=sharing)
+
 ![BuildInfra](https://drive.google.com/file/d/1k2nyKCGq8OSkzCY1M6TrPStDoUHJoz_9/view?usp=sharing)
 
 # Technologies Used
