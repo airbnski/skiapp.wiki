@@ -1,5 +1,5 @@
 # REST Interface Specifications
-
+Our Swagger REST Interface Specification can be accessed here: http://airbnski.ch:8082/
 
 <table>
   <tr>
