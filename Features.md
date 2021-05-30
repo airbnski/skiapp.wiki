@@ -1,4 +1,22 @@
-# ASE Feature List 
+# Final Feature List
+*   Acquire and view data about ski resorts
+    *   Resort name
+    *   Resort website
+    *   Resort ski map
+    *   Weather (outlook and temperature)
+    *   Distance from search location to resort
+    *   Ski slope distances with difficulty
+*   Search functionality including filters on ski resort information
+    *   Search by location (city, address, etc)
+    *   Filter by distance from location
+    *   Filter by current weather outlook
+    *   Filter by current temperature
+*   Interactive map with ski resort locations shown
+    *   Map with markers indicating ski resort locations
+*   Dynamic list of ski resorts
+    *   List of ski resorts and their relevant data shown and updated using filters and searches
+
+# Original Feature List 
 
 This document is intended to list our potential features with their priority score, our estimated effort for implementation, and the assigned sprint number.
 
