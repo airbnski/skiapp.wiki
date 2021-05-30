@@ -27,6 +27,11 @@ https://developers.google.com/maps/documentation/javascript/overview
 
 https://developers.google.com/maps/documentation/embed/get-started
 
+### Position Stack API
+We used this API to obtain latitude and longitude coordinates for any city name or address that a user may enter in the search box.
+
+http://api.positionstack.com/v1
+
 ### Ski Resort Maps
 We make use of the Skimap.org API to provide piste maps for ski resorts.
 
