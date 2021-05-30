@@ -32,5 +32,5 @@ All of AirBNSKi's infrastructure is hosted on the Google Cloud Platform.
 
 - Erlin Zylalaj
 
-- Ivana...
+- Ivana Franovic
 
