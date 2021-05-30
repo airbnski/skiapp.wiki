@@ -4,7 +4,7 @@
 **Back End**: Our backend micro services are written in Java with Spring framework. 
 
 # Build Infrastructure
-Our build server is hosted on Google Cloud Platform.
+Our build server is hosted on Google Cloud Platform. We make use of Jenkins pipelines connected to our Github repositories to test, build, containerise our applications and publish them to Dockerhub.
 
 [Build Infrastructure](https://drive.google.com/file/d/1k2nyKCGq8OSkzCY1M6TrPStDoUHJoz_9/view?usp=sharing)
 
