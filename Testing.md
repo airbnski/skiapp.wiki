@@ -17,3 +17,5 @@ On merge of a feature branch into develop, the build pipeline is triggered. This
 
 `deploy`
 Or merge of a release branch into master, the deploy pipeline is triggered. Our master repository is set up with branch rules which only allow merging if the test & build status checks are successful. The deploy pipeline fetches latest version of docker images from Dockerhub and uses the docker-compose command on our production virtual machine to serve the micro services.
+
+[CI/CD Server dashboard](https://drive.google.com/file/d/1rlh-HecO3cCrLnh534OgYtYCCJXhrCPr/view?usp=sharing)
