@@ -1,6 +1,8 @@
 # AirBNSki WiKi
 Welcome to the AirBNSki Wiki.
 
+Our app can be accessed at http://airbnski.ch.
+
 Here you will find all the documentation, resources and decisions taken by our team during development of the application.
 
 ## Data Sources & External APIs
