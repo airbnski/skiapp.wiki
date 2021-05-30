@@ -1,6 +1,9 @@
 # REST Interface Specifications
+
+## Finalized Documentation
 Our Swagger REST Interface Specification can be accessed here: http://airbnski.ch:8082/
 
+## Initially Proposed Interface
 <table>
   <tr>
    <td><strong>Mapping</strong>
