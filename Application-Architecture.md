@@ -6,6 +6,8 @@
 # Build Infrastructure
 Our build server is hosted on Google Cloud Platform.
 
+![BuildInfra](https://drive.google.com/file/d/1k2nyKCGq8OSkzCY1M6TrPStDoUHJoz_9/view?usp=sharing)
+
 # Technologies Used
 **GitHub:** This will be used as our code repository where we create our feature branches, commit changes, and conduct pull requests to merge branches before deployment. We will also likely use this for issue tracking by creating tickets as we find issues.
 
