@@ -1,0 +1,138 @@
+# REST Interface Specifications
+
+
+<table>
+  <tr>
+   <td><strong>Mapping</strong>
+   </td>
+   <td><strong>Method</strong>
+   </td>
+   <td><strong>Parameter</strong>
+   </td>
+   <td><strong>Parameter Type</strong>
+   </td>
+   <td><strong>Code</strong>
+   </td>
+   <td><strong>Returned Value</strong>
+   </td>
+   <td><strong>Description</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>/resort/{longitude}/{latitude}
+   </td>
+   <td>GET
+   </td>
+   <td>longitude,
+<p>
+latitude
+<p>
+&lt;BigDecimal>
+   </td>
+   <td>Query
+   </td>
+   <td>200
+   </td>
+   <td>List&lt;Resort>:
+<p>
+id, 
+<p>
+name, 
+<p>
+website, 
+<p>
+skiMapLink, 
+<p>
+slope, 
+<p>
+temperature, 
+<p>
+weather
+   </td>
+   <td>Retrieve list of resorts nearby location. ONLY SWITZERLAND
+   </td>
+  </tr>
+  <tr>
+   <td>/resort/{sortBy}
+   </td>
+   <td>GET
+   </td>
+   <td>sortBy (can be distance, weather, etc)
+   </td>
+   <td>Query
+   </td>
+   <td>200
+   </td>
+   <td>List&lt;Resort>
+   </td>
+   <td>Retrieve all resorts in Switzerland
+   </td>
+  </tr>
+  <tr>
+   <td>/resort/{id}
+   </td>
+   <td>GET
+   </td>
+   <td>resortId &lt;Long>
+   </td>
+   <td>Query
+   </td>
+   <td>200
+   </td>
+   <td>Resort: 
+<p>
+resortId&lt;Long>, location&lt;coordinates>,
+<p>
+List&lt;Slope>,
+<p>
+List&lt;Lift>,
+<p>
+isOpen&lt;Boolean>
+   </td>
+   <td>Retrieve resort with ResortId
+   </td>
+  </tr>
+  <tr>
+   <td>/resort/{id}
+   </td>
+   <td>GET
+   </td>
+   <td>resortId &lt;Long>
+   </td>
+   <td>Query
+   </td>
+   <td>404
+   </td>
+   <td>Error: 
+<p>
+reason &lt;String>
+   </td>
+   <td>Resort with ResortId can’t be found
+   </td>
+  </tr>
+  <tr>
+   <td>/weather/{latitude},{longitude}
+   </td>
+   <td>GET
+   </td>
+   <td>longitude,
+<p>
+latitude
+<p>
+&lt;BigDecimal>
+   </td>
+   <td>Body
+   </td>
+   <td>200
+   </td>
+   <td>weather &lt;String>,
+<p>
+temp &lt;float>,
+<p>
+degree &lt;String>,
+   </td>
+   <td>Retrieve weather by coordinates 
+   </td>
+  </tr>
+</table>
+
