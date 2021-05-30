@@ -1,8 +1,7 @@
 # Technology Stack
-**Front End**: Our frontend will be created as an SPA written in React.
+**Front End**: Our frontend is created as a SPA written in React JS.
 
-**Back End**: This will be used for our backen
-
+**Back End**: Our backend micro services are written in Java with Spring framework. 
 
 # Technologies Used
 **GitHub:** This will be used as our code repository where we create our feature branches, commit changes, and conduct pull requests to merge branches before deployment. We will also likely use this for issue tracking by creating tickets as we find issues.
