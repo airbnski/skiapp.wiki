@@ -12,4 +12,6 @@
 
 **Jenkins**: This will be our automation & continuous integration/deployment server. We make use of 3 pipeline stages: `Test` `Build` & `Deploy`
 
+
+
 **Docker:** This will be used to containerize our application and create images for deployment. We will use Docker for spawning containers of our units of software, which will be published to Dockerhub.
