@@ -29,8 +29,9 @@ While defining our REST API specifications we originally proposed having GET req
 ## Ski Map Image vs Ski Map URL
 We knew from the start that we wanted to implement the ability for a user to see the corresponding ski map to each ski resort for a visual sense of the slopes available. When we discovered that our dataset had these maps stored as urls, we discussed whether it made more sense for us to fetch the maps and store them locally to then be embedded into our webpage's display, or whether we wanted to provide the url to the most up-to-date ski map given in our dataset. Due to the static nature of having the maps downloaded in a way that they can not be updated unless scheduled to do so, which would add another layer of complexity, we decided to simply include the link to the recent ski map that would open in a new tab in order to not disrupt the user's experience on our webpage.
 
-## Slope Distance Calculations
-API call for slope distances from OpenStreetMaps or database?
-    *   Calling external api too slow
-    *   Pulling copy using docker takes a long time to configure
-    *   Database takes long to implement and is static 
+## Fetching Slope Distances
+Originally, we wanted to use the ski resorts and slopes API by OpenSkiMaps.org to obtain the slope information. This API enables you to send a location or ID and get details for that resort containing the desired information. However, this call was very slow and had a limited number of calls from a free user account. Therefore, we needed to try something else.
+
+Next, we tried cloning the API since it is open source and available to do so. However, Switzerland alone was 65GB and we didn't have that amount of space, even on the cloud. 
+
+Finally, we decided to fetch just the geoJSON data, that contained about 1600 JSON objects. We cleaned the data using excel to get only Switzerland results. That JSON file is hosted on our server. When we run the application, we read that file and store it temporarily into a map. Whenever a request comes from the client we reference that map which makes it instantaneous.
