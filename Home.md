@@ -1,5 +1,5 @@
 # AirBNSki WiKi
-Welcome to AirBNSki Wiki.
+Welcome to the AirBNSki Wiki.
 
 Here you will find all the documentation, resources and decisions taken by our team during development of the application.
 
