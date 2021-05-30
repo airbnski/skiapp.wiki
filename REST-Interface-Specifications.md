@@ -4,7 +4,7 @@
 Our Swagger REST Interface Specification can be accessed here: http://airbnski.ch:8082/ We used this for our API design, development, documentation and testing. This was produced using Swagger Code Generation to provide an API interface for the resort service that is used by the client. We used this heavily for testing as well to ensure the proper payloads were being sent and recieved.
 
 ## Initially Proposed Interface
-This was the rough outline before implementation. Afterwards, we proceeded by mocking and virtualizing api specifications using [resort](https://github.com/airbnski/skiapp/blob/develop/service/resort/src/main/resources/resort.yaml) file. We used that for model and rest interface modifications and testing evolving into our living documentation. 
+This was the rough outline before implementation. Afterwards, we proceeded by mocking and virtualizing api specifications using [resort](https://github.com/airbnski/skiapp/blob/develop/service/resort/src/main/resources/resort.yaml) file. We used that for model and rest interface modifications and testing, evolving into our living swagger documentation. 
 
 
 <table>
