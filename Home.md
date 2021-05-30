@@ -8,7 +8,7 @@ Here you will find all the documentation, resources and decisions taken by our t
 ## Data Sources & External APIs
 AirBNSki makes use of multiple different APIs and datasources to combine & provide our own unique functionality. Here is an overview of the data sources we make use of:
 
-1. Ski Resorts & Slopes
+### Ski Resorts & Slopes
 To get information of all ski resorts in Switzerland, along with information of pistes and coordinates for map, we make use of the GeoJSON data provided by OpenSkiMap.org. Instead of fetching the whole dataset with REST API, which is very time-expensive, we cloned the GeoJSON dataset and host on the server with our application. This allows us to create a virtual map in our application which can serve requests quickly.
 
 https://openskimap.org/?about
